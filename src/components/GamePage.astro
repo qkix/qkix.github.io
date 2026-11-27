@@ -3,10 +3,14 @@ import { asset } from "../lib/asset";
 import { T, href, type Game, type Lang, PLAY_WEB } from "../data/site";
 import GameHead from "./GameHead.astro";
 import Trailer from "./Trailer.astro";
+import { GUIDES } from "../data/guides";
 
 interface Props { lang: Lang; game: Game }
 const { lang, game } = Astro.props;
 const t = T[lang];
+const guide = GUIDES[game.id]?.[lang];
+const faqLd = guide && JSON.stringify({ "@context": "https://schema.org", "@type": "FAQPage",
+  mainEntity: guide.faq.map(([q, a]) => ({ "@type": "Question", name: q, acceptedAnswer: { "@type": "Answer", text: a } })) });
 const shotLang = game.shotLangs.includes(lang) ? lang : "en";
 ---
 <GameHead lang={lang} game={game} title={game.name} line={game.tag[lang]} />
@@ -20,6 +24,15 @@ const shotLang = game.shotLangs.includes(lang) ? lang : "en";
     <div class="shots" data-shots>
       {game.shots.map((s) => <img class="px" src={asset(`/${game.id}/shots/${shotLang}/${s}.png`)} alt="" width="360" height="640" loading="lazy">)}
     </div>
+    {guide && (
+      <article class="guide">
+        <section><h2>{t.g_play.replace("{name}", game.name)}</h2>{guide.play.map((p) => <p>{p}</p>)}</section>
+        <section><h2>{t.g_tips}</h2><ul class="feats">{guide.tips.map((x) => <li>{x}</li>)}</ul></section>
+        <section><h2>{t.g_made}</h2>{guide.made.map((p) => <p>{p}</p>)}</section>
+        <section><h2>{t.g_faq}</h2><dl class="faq">{guide.faq.map(([q, a]) => <><dt>{q}</dt><dd>{a}</dd></>)}</dl></section>
+        <script type="application/ld+json" set:html={faqLd} />
+      </article>
+    )}
     {game.roadmap && (
       <div class="rmband">
         <div><p class="eyebrow">{t.rm_title}</p>

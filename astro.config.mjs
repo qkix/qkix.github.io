@@ -8,10 +8,10 @@ export default defineConfig({
   site: "https://qkix.eu",
   trailingSlash: "always",
   build: { format: "directory" },
-  // the sitemap: real pages only - not the old game addresses (they forward, or the old privacy copy) nor /g/ /sp/ aliases
+  // the sitemap: real pages only - not the old game addresses (they forward, or the old privacy copy) nor /g/ /sp/ aliases, nor the noindex test sign-up pages
   integrations: [sitemap({ filter: (page) => {
     const p = new URL(page).pathname.replace(/^\/pl\//, "/");
-    if (p.includes("/steer-clear/") || p.startsWith("/g/") || p.startsWith("/sp/")) return false;
-    return p === "/" || p === "/privacy-policy/" || p.startsWith("/games/") || p.startsWith("/strapi-plugins/");
+    if (p.includes("/steer-clear/") || /^\/games\/[^/]+\/test\/$/.test(p) || p.startsWith("/g/") || p.startsWith("/sp/")) return false;
+    return p === "/" || p === "/privacy-policy/" || p === "/about/" || p.startsWith("/games/") || p.startsWith("/strapi-plugins/");
   } })],
 });

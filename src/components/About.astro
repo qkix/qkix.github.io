@@ -1,0 +1,72 @@
+---
+// /about/ (27 Nov 2026): who qkix is and how the games and plugins are made - the long version of the home's "How I work".
+import { GAMES, MAIL, href, type Lang } from "../data/site";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const live = GAMES.filter((g) => g.status === "live");
+const C = {
+  en: {
+    eyebrow: "About the studio", h1: "qkix – a one-person studio from Poland",
+    intro: "qkix is a small independent studio run by one developer in Poland. It makes two kinds of things: pixel-art mobile games you play with one thumb, and open-source plugins for Strapi, the headless CMS. This page explains how both are made and what you can expect from them.",
+    sections: [
+      ["The games", [
+        `There are ${GAMES.length} qkix games so far, ${live.length} of them out on Google Play: ${live.map((g) => g.name).join(", ")}. Each one is small on purpose – a single idea, worked out properly, that you can play in a minute on the bus and come back to for weeks. They are all played in portrait with one thumb, and none of them need an account.`,
+        "The games cover very different moods: a lane runner where the road tells you what is coming, sliding puzzles on a meadow and in a mine, a tank battle in a brick maze, picture logic that turns into cross-stitch, a 3D well of falling blocks and a hot-air balloon that can only travel by changing height. Each has its own look and its own music rather than one template with new colours.",
+      ]],
+      ["How they are made", [
+        "Every game is built in the Godot engine. The art is not drawn by hand and not made with AI image tools: small Python programs draw every sprite pixel by pixel, at the game's real resolution of 180×320, with their own palettes, light and shadow. Sound effects and music are generated in code the same way. That keeps the look consistent and lets a whole game be redrawn when something needs to change.",
+        "The puzzle games use solvers – programs that find the shortest solution of every level – so no level is impossible and the gold medals are always reachable. Every game also has an automatic test that plays it through before each release. New versions go to a group of testers on Google Play before they reach everyone.",
+      ]],
+      ["Fair to play", [
+        "The games are free. There is one small banner, and a video ad only plays when you choose one – for a second chance, double coins or a hint. There are no ads forced between levels, no energy bars, no timers that make you wait and no loot boxes. Purchases are optional and cosmetic, or remove the banner.",
+        "Gameplay statistics are opt-in: nothing is sent until you answer YES, and what is sent is anonymous (for example how far a run went and why it ended). Hoplow, which is made for children too, collects no statistics at all. Each game has its own privacy policy on this site.",
+      ]],
+      ["The Strapi plugins", [
+        "Besides games, qkix publishes free, MIT-licensed plugins for Strapi v5 on npm: a richer text editor, server-rendered charts, version history, review gates, schema diagrams and import / export. They come from the same habits as the games: small, finished and tested against a real Strapi.",
+      ]],
+      ["Get in touch", [
+        `Ideas for a game, a bug, a question about a plugin or a press request – write to ${MAIL}. Every game also has a public roadmap where you can see what is coming and suggest what you would like next. You can follow new games and short gameplay clips on YouTube, Instagram, TikTok and X as @qkixgames / @qkix.games.`,
+      ]],
+    ],
+    games: "See the games", plugins: "See the plugins",
+  },
+  pl: {
+    eyebrow: "O studiu", h1: "qkix – jednoosobowe studio z Polski",
+    intro: "qkix to małe, niezależne studio prowadzone przez jednego programistę z Polski. Robi dwa rodzaje rzeczy: pixelowe gry na telefon, w które gra się jednym kciukiem, i otwarte pluginy do Strapi, headless CMS-a. Ta strona opowiada, jak jedne i drugie powstają i czego można się po nich spodziewać.",
+    sections: [
+      ["Gry", [
+        `Do tej pory powstało ${GAMES.length} gier qkix, z czego ${live.length} jest już w Google Play: ${live.map((g) => g.name).join(", ")}. Każda jest celowo mała – jeden pomysł, porządnie dopracowany, w który zagrasz przez minutę w autobusie i do którego wracasz tygodniami. We wszystkie gra się w pionie jednym kciukiem i żadna nie wymaga konta.`,
+        "Gry mają bardzo różne nastroje: jazda po pasach, w której droga mówi, co się stanie, przesuwane łamigłówki na łące i w kopalni, bitwa czołgów w ceglanym labiryncie, obrazki logiczne, które zamieniają się w haft krzyżykowy, studnia 3D ze spadającymi klockami i balon, który podróżuje tylko przez zmianę wysokości. Każda ma własny wygląd i własną muzykę, a nie jeden szablon w nowych kolorach.",
+      ]],
+      ["Jak powstają", [
+        "Każda gra powstaje w silniku Godot. Grafika nie jest rysowana ręcznie ani robiona narzędziami AI: małe programy w Pythonie rysują każdy sprite piksel po pikselu, w prawdziwej rozdzielczości gry 180×320, z własnymi paletami, światłem i cieniem. Efekty dźwiękowe i muzyka są generowane w kodzie tak samo. Dzięki temu wygląd jest spójny, a całą grę da się przerysować, gdy coś trzeba zmienić.",
+        "Łamigłówki korzystają z solverów – programów, które znajdują najkrótsze rozwiązanie każdego poziomu – więc żaden poziom nie jest niemożliwy, a złote medale zawsze da się zdobyć. Każda gra ma też automatyczny test, który przechodzi ją przed każdym wydaniem. Nowe wersje najpierw trafiają do grupy testerów w Google Play, a dopiero potem do wszystkich.",
+      ]],
+      ["Uczciwa gra", [
+        "Gry są darmowe. Jest jeden mały baner, a film reklamowy włącza się tylko wtedy, gdy sam go wybierzesz – po drugą szansę, podwójne monety albo podpowiedź. Nie ma reklam wymuszanych między poziomami, pasków energii, zegarów, na które trzeba czekać, ani skrzynek z losowymi nagrodami. Zakupy są opcjonalne i kosmetyczne albo usuwają baner.",
+        "Statystyki z gry są dobrowolne: nic nie jest wysyłane, dopóki nie odpowiesz TAK, a to, co trafia na serwer, jest anonimowe (na przykład jak daleko zaszedł przejazd i dlaczego się skończył). Hoplow, zrobione także dla dzieci, nie zbiera żadnych statystyk. Każda gra ma na tej stronie własną politykę prywatności.",
+      ]],
+      ["Pluginy do Strapi", [
+        "Poza grami qkix publikuje darmowe pluginy na licencji MIT do Strapi v5 w npm: bogatszy edytor tekstu, wykresy renderowane na serwerze, historię wersji, akceptację zmian, diagramy schematu oraz import i eksport. Powstają z tych samych nawyków co gry: małe, skończone i przetestowane na prawdziwym Strapi.",
+      ]],
+      ["Kontakt", [
+        `Pomysł na grę, błąd, pytanie o plugin albo prośba prasowa – napisz na ${MAIL}. Każda gra ma też publiczną mapę drogową, gdzie widać, co szykujemy, i można zaproponować, czego chcesz. Nowe gry i krótkie fragmenty rozgrywki znajdziesz na YouTube, Instagramie, TikToku i X jako @qkixgames / @qkix.games.`,
+      ]],
+    ],
+    games: "Zobacz gry", plugins: "Zobacz pluginy",
+  },
+}[lang];
+---
+<section class="block wrap about">
+  <p class="eyebrow">{C.eyebrow}</p>
+  <h1>{C.h1}</h1>
+  <p class="about-intro">{C.intro}</p>
+  {C.sections.map(([h, ps]) => (
+    <section><h2>{h}</h2>{(ps as string[]).map((p) => <p>{p}</p>)}</section>
+  ))}
+  <div class="about-cta">
+    <a class="btn" href={href(lang, "games/")}>{C.games} →</a>
+    <a class="btn ghost" href={href(lang, "strapi-plugins/")}>{C.plugins} →</a>
+  </div>
+</section>

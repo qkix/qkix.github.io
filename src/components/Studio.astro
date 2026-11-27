@@ -41,6 +41,7 @@ const dl = (Math.round(monthly / 100) / 10).toLocaleString(lang === "pl" ? "pl-P
 
 <section class="block wrap" id="about"><p class="eyebrow">{t.st_how_eyebrow}</p><h2>{t.st_how_h}</h2>
   <ol class="st-how">{t.st_how.map((line: string) => <li>{line}</li>)}</ol>
+  <p><a class="btn ghost" href={href(lang, "about/")}>{t.about_more} →</a></p>
 </section>
 
 <section class="block wrap" id="contact"><p class="eyebrow">{t.contact_eyebrow}</p><h2>{t.contact_h2}</h2>

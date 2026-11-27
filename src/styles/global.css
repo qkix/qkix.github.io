@@ -369,3 +369,18 @@ body[data-style="dev"]::before { background: var(--night); }
 .store .btn.web { justify-content: center; font-weight: 600; font-size: 17px; padding: 12px 18px; }
 .webnote { margin: -4px 0 4px; font-size: 13px; color: var(--muted); }
 .webchip { justify-self: start; font: 11px var(--pixel); color: #12141f; background: var(--grass); border-radius: 4px; padding: 3px 7px; margin-top: 4px; grid-column: 2; }
+
+/* the game page's long part: how to play, tips, behind the game, FAQ (27 Nov 2026) */
+.guide { display: grid; gap: 28px; margin: 32px 0 24px; max-width: 68ch; }
+.guide h2 { font-size: 22px; margin: 0 0 12px; text-wrap: balance; }
+.guide p { color: var(--muted); margin: 0 0 12px; line-height: 1.65; }
+.faq { margin: 0; display: grid; gap: 14px; }
+.faq dt { font-weight: 700; color: var(--ink); }
+.faq dd { margin: 4px 0 0; color: var(--muted); line-height: 1.6; }
+.about { max-width: 72ch; }
+.about h1 { font-size: clamp(28px, 6vw, 40px); margin: 0 0 16px; text-wrap: balance; }
+.about h2 { font-size: 22px; margin: 28px 0 10px; }
+.about p { line-height: 1.65; }
+.about-intro { font-size: 18px; }
+.about-cta { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 28px; }
+.block.about { display: block; }

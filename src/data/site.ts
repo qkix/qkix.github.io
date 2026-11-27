@@ -112,7 +112,7 @@ export const GAMES: Game[] = [
             store: "https://play.google.com/store/apps/details?id=eu.qkix.layerfall" },
   },
   {
-    id: "windlayers", name: "Windlayers", accent: "#E8584A", status: "test",
+    id: "windlayers", name: "Windlayers", accent: "#E8584A", status: "live",
     shots: ["1_menu", "2_wind", "3_deliver", "4_night", "6_album"], shotLangs: ["en"], videoLangs: [],
     tag: { en: "A hot-air balloon post: ride the wind layers and drop the mail on every house.",
            pl: "Balonowa poczta: łap warstwy wiatru i zrzucaj listy na każdy dom." },
@@ -142,7 +142,7 @@ export const COMMUNITY_API = "https://qkix-community.qkix.workers.dev";
 const en = {
   title: "qkix – pixel games and Strapi plugins",
   description: "qkix is a one-person studio: small pixel-art games for one thumb (Hoplow, Inchway, Rubblers…) and open-source plugins for Strapi v5.",
-  nav_games: "Games", nav_videos: "Videos", nav_about: "About", nav_contact: "Contact",
+  nav_games: "Games", nav_videos: "Videos", nav_about: "About", about_title: "About the studio", description_about: "qkix is a one-person studio from Poland making one-thumb pixel-art games and open-source Strapi plugins: how they are made, fair ads, privacy, contact.", about_more: "More about the studio", nav_contact: "Contact",
   nav_plugins: "Strapi plugins", nav_home: "Home",
   web_play: "Play in your browser", web_chip: "Play in browser", web_note: "Free, with ads. Your progress stays in this browser – the app keeps it in the cloud.",
   games_title: "Tiny pixel games for one thumb", description_games: "Small, cozy pixel-art games for Android and iPhone, for one thumb: Hoplow, Inchway, Rubblers, Gloomdeep, Crosswoven and more.",
@@ -181,6 +181,7 @@ const en = {
   contact_eyebrow: "Contact", contact_h2: "Say hi", copy: "Copy", copied: "Copied",
   status_live: "On Google Play", status_test: "Closed test", status_soon: "Coming soon", status_dev: "In development",
   play_small: "Get it on", play_soon: "Soon on", info_platform_live: "Android", tester: "Become a tester", trailer: "Trailer", yt_play: "Play the trailer (YouTube)",
+  g_play: "How to play {name}", g_tips: "Tips", g_made: "Behind the game", g_faq: "Questions and answers",
   back: "All games", privacy: "Privacy policy", features: "What's inside", shots: "Screenshots",
   info_platform: "Platform", info_platform_v: "Android", info_price: "Price", info_price_v: "Free, cosmetic in-app purchases",
   info_langs: "Languages", info_langs_v: "EN PL ES PT DE FR IT RU TR ID",
@@ -216,7 +217,7 @@ const en = {
 const pl: typeof en = {
   title: "qkix – pixelowe gry i pluginy Strapi",
   description: "qkix to jednoosobowe studio: małe gry pixel art na jeden kciuk (Hoplow, Inchway, Rubblers…) i pluginy open source do Strapi v5.",
-  nav_games: "Gry", nav_videos: "Filmy", nav_about: "O nas", nav_contact: "Kontakt",
+  nav_games: "Gry", nav_videos: "Filmy", nav_about: "O studiu", about_title: "O studiu", description_about: "qkix to jednoosobowe studio z Polski: pixelowe gry na jeden kciuk i otwarte pluginy do Strapi. Jak powstają, uczciwe reklamy, prywatność, kontakt.", about_more: "Więcej o studiu", nav_contact: "Kontakt",
   nav_plugins: "Pluginy Strapi", nav_home: "Start",
   web_play: "Zagraj w przeglądarce", web_chip: "Gra w przeglądarce", web_note: "Za darmo, z reklamami. Postęp zostaje w tej przeglądarce – aplikacja trzyma go w chmurze.",
   games_title: "Małe pixelowe gry na jeden kciuk", description_games: "Małe, przytulne gry pixel art na Androida i iPhone'a, na jeden kciuk: Hoplow, Inchway, Rubblers, Gloomdeep, Crosswoven i inne.",
@@ -255,6 +256,7 @@ const pl: typeof en = {
   contact_eyebrow: "Kontakt", contact_h2: "Napisz do nas", copy: "Kopiuj", copied: "Skopiowano",
   status_live: "W Google Play", status_test: "Zamknięte testy", status_soon: "Wkrótce", status_dev: "W produkcji",
   play_small: "Pobierz z", play_soon: "Wkrótce w", info_platform_live: "Android", tester: "Zostań testerem", trailer: "Trailer", yt_play: "Odtwórz trailer (YouTube)",
+  g_play: "Jak grać w {name}", g_tips: "Wskazówki", g_made: "Jak powstała gra", g_faq: "Pytania i odpowiedzi",
   back: "Wszystkie gry", privacy: "Polityka prywatności", features: "Co w środku", shots: "Zrzuty ekranu",
   info_platform: "Platforma", info_platform_v: "Android", info_price: "Cena", info_price_v: "Za darmo, zakupy wyglądu w grze",
   info_langs: "Języki", info_langs_v: "EN PL ES PT DE FR IT RU TR ID",
