@@ -1,0 +1,31 @@
+---
+// /devlog/ (28 Nov 2026): the list of articles, newest first.
+import { asset } from "../lib/asset";
+import { POSTS } from "../data/devlog";
+import { T, href, type Lang } from "../data/site";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const t = T[lang];
+const posts = [...POSTS].sort((a, b) => b.date.localeCompare(a.date));
+const day = (d: string) => new Date(d + "T12:00:00Z").toLocaleDateString(lang === "pl" ? "pl-PL" : "en-GB", { day: "numeric", month: "long", year: "numeric" });
+---
+<section class="block wrap devlog">
+  <p class="eyebrow">{t.nav_devlog}</p>
+  <h1>{t.devlog_title}</h1>
+  <p class="about-intro">{t.devlog_lead}</p>
+  <ol class="posts">
+    {posts.map((p) => (
+      <li>
+        <a class="post-card" href={href(lang, `devlog/${p.id}/`)}>
+          <img class="px" src={asset(p.cover)} alt="" width="90" height="160" loading="lazy">
+          <span>
+            <time datetime={p.date}>{day(p.date)}</time>
+            <b>{p.text[lang].title}</b>
+            <small>{p.text[lang].lead}</small>
+          </span>
+        </a>
+      </li>
+    ))}
+  </ol>
+</section>

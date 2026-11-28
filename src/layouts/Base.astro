@@ -65,6 +65,7 @@ const desc = description ?? t.description;
       <a href={href(lang, "games/")} aria-current={style === "games" ? "true" : undefined}>{t.nav_games}</a>
       <a href={href(lang, "strapi-plugins/")} aria-current={style === "dev" ? "true" : undefined}>{t.nav_plugins}</a>
       {style === "games" && <a href={href(lang, "games/#videos")}>{t.nav_videos}</a>}
+      <a href={href(lang, "devlog/")} aria-current={path.startsWith("devlog/") ? "true" : undefined}>{t.nav_devlog}</a>
       <a href={href(lang, "#contact")}>{t.nav_contact}</a>
     </nav>
     <div class="lang" role="group" aria-label={t.lang_label}>
@@ -77,6 +78,7 @@ const desc = description ?? t.description;
   <footer><div class="wrap">
     <span>© 2026 qkix</span>
     <a href={href(lang, "about/")}>{t.about_title}</a>
+    <a href={href(lang, "devlog/")}>{t.nav_devlog}</a>
     <a href={href(lang, "privacy-policy/")}>{t.pp_title}</a>
     <a href={href(lang, "games/")}>{t.nav_games}</a>
     <a href={href(lang, "strapi-plugins/")}>{t.nav_plugins}</a>

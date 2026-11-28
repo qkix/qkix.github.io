@@ -1,0 +1,38 @@
+---
+// /devlog/<post>/ (28 Nov 2026): one article + BlogPosting data for search engines.
+import { asset } from "../lib/asset";
+import type { Post } from "../data/devlog";
+import { GAMES, T, href, type Lang } from "../data/site";
+
+interface Props { lang: Lang; post: Post }
+const { lang, post } = Astro.props;
+const t = T[lang];
+const x = post.text[lang];
+const day = new Date(post.date + "T12:00:00Z").toLocaleDateString(lang === "pl" ? "pl-PL" : "en-GB", { day: "numeric", month: "long", year: "numeric" });
+const games = GAMES.filter((g) => post.games.includes(g.id));
+const ld = JSON.stringify({
+  "@context": "https://schema.org", "@type": "BlogPosting", headline: x.title, description: x.lead,
+  datePublished: post.date, inLanguage: lang, image: new URL(post.cover, "https://qkix.eu").href,
+  author: { "@type": "Organization", name: "qkix", url: "https://qkix.eu/" },
+  publisher: { "@type": "Organization", name: "qkix", url: "https://qkix.eu/" },
+});
+---
+<article class="block wrap post">
+  <p class="eyebrow"><a href={href(lang, "devlog/")}>{t.nav_devlog}</a> · <time datetime={post.date}>{day}</time></p>
+  <h1>{x.title}</h1>
+  <p class="about-intro">{x.lead}</p>
+  {x.body.map((b) =>
+    b[0] === "h" ? <h2>{b[1]}</h2>
+    : b[0] === "ul" ? <ul class="feats">{b[1].map((i) => <li>{i}</li>)}</ul>
+    : b[0] === "img" ? <figure><img class="px" src={asset(b[1])} alt={b[2]} width="180" height="320" loading="lazy"><figcaption>{b[2]}</figcaption></figure>
+    : <p>{b[1]}</p>
+  )}
+  {games.length > 0 && (
+    <div class="post-games">
+      <p class="eyebrow">{t.devlog_games}</p>
+      <div class="about-cta">{games.map((g) => <a class="btn ghost" href={href(lang, `games/${g.id}/`)}>{g.name}</a>)}</div>
+    </div>
+  )}
+  <p><a href={href(lang, "devlog/")}>← {t.devlog_back}</a></p>
+  <script type="application/ld+json" set:html={ld} />
+</article>
