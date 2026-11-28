@@ -1,6 +1,6 @@
 {
   "better-blocks": {
-    "version": "0.24.0",
+    "version": "0.25.2",
     "packages": [
       "strapi-plugin-better-blocks",
       "better-blocks-react-renderer",
@@ -9,37 +9,37 @@
       "better-blocks-core"
     ],
     "downloads": {
-      "strapi-plugin-better-blocks": 1552,
-      "better-blocks-react-renderer": 926,
-      "better-blocks-astro-renderer": 637,
-      "better-blocks-vue-renderer": 750,
+      "strapi-plugin-better-blocks": 1703,
+      "better-blocks-react-renderer": 769,
+      "better-blocks-astro-renderer": 381,
+      "better-blocks-vue-renderer": 479,
       "better-blocks-core": 1702
     },
-    "monthly": 5567,
+    "monthly": 5034,
     "changelog": [
       {
-        "version": "0.24.0 (2026-10-28)",
+        "version": "0.25.2 (2026-11-21)",
         "notes": [
-          "render diagrams with Pele everywhere, aligned, with a safe upgrade path",
-          "render the editor's diagram preview with Pele"
+          "support Node 26",
+          "aleksander @baskaaleksander"
         ]
       },
       {
-        "version": "0.23.12 (2026-10-26)",
+        "version": "0.25.1 (2026-11-17)",
         "notes": [
-          "update dependencies to their latest majors"
+          "stop the slash menu being clipped by the editor"
         ]
       },
       {
-        "version": "0.23.11 (2026-10-26)",
+        "version": "0.25.0 (2026-11-17)",
         "notes": [
-          "accept any slate patch release as a peer"
+          "turn editor features off per field or project-wide"
         ]
       }
     ]
   },
   "chartkit": {
-    "version": "0.3.3",
+    "version": "0.3.4",
     "packages": [
       "strapi-plugin-chartkit",
       "chartkit-core",
@@ -49,15 +49,22 @@
       "chartkit-editor"
     ],
     "downloads": {
-      "strapi-plugin-chartkit": 731,
-      "chartkit-core": 844,
-      "chartkit-react-renderer": 689,
-      "chartkit-astro-renderer": 699,
-      "chartkit-vue-renderer": 638,
-      "chartkit-editor": 702
+      "strapi-plugin-chartkit": 447,
+      "chartkit-core": 487,
+      "chartkit-react-renderer": 443,
+      "chartkit-astro-renderer": 436,
+      "chartkit-vue-renderer": 394,
+      "chartkit-editor": 418
     },
-    "monthly": 4303,
+    "monthly": 2625,
     "changelog": [
+      {
+        "version": "0.3.4 (2026-11-21)",
+        "notes": [
+          "support Node 26",
+          "aleksander @baskaaleksander"
+        ]
+      },
       {
         "version": "0.3.3 (2026-10-28)",
         "notes": []
@@ -67,23 +74,26 @@
         "notes": [
           "update dependencies to their latest majors"
         ]
-      },
-      {
-        "version": "0.3.1 (2026-10-26)",
-        "notes": []
       }
     ]
   },
   "rewind": {
-    "version": "0.4.3",
+    "version": "0.4.4",
     "packages": [
       "strapi-plugin-rewind"
     ],
     "downloads": {
-      "strapi-plugin-rewind": 1008
+      "strapi-plugin-rewind": 720
     },
-    "monthly": 1008,
+    "monthly": 720,
     "changelog": [
+      {
+        "version": "0.4.4 (2026-11-21)",
+        "notes": [
+          "support Node 26",
+          "aleksander @baskaaleksander"
+        ]
+      },
       {
         "version": "0.4.3 (2026-10-28)",
         "notes": []
@@ -93,23 +103,26 @@
         "notes": [
           "update dependencies to their latest majors"
         ]
-      },
-      {
-        "version": "0.4.1 (2026-10-26)",
-        "notes": []
       }
     ]
   },
   "greenlight": {
-    "version": "0.1.8",
+    "version": "0.1.9",
     "packages": [
       "strapi-plugin-greenlight"
     ],
     "downloads": {
-      "strapi-plugin-greenlight": 912
+      "strapi-plugin-greenlight": 489
     },
-    "monthly": 912,
+    "monthly": 489,
     "changelog": [
+      {
+        "version": "0.1.9 (2026-11-21)",
+        "notes": [
+          "support Node 26",
+          "aleksander @baskaaleksander"
+        ]
+      },
       {
         "version": "0.1.8 (2026-10-28)",
         "notes": []
@@ -119,25 +132,26 @@
         "notes": [
           "update dependencies to their latest majors"
         ]
-      },
-      {
-        "version": "0.1.6 (2026-10-26)",
-        "notes": [
-          "hide the review panel on content types without a workflow"
-        ]
       }
     ]
   },
   "blueprint": {
-    "version": "0.1.5",
+    "version": "0.1.6",
     "packages": [
       "strapi-plugin-blueprint"
     ],
     "downloads": {
-      "strapi-plugin-blueprint": 646
+      "strapi-plugin-blueprint": 394
     },
-    "monthly": 646,
+    "monthly": 394,
     "changelog": [
+      {
+        "version": "0.1.6 (2026-11-21)",
+        "notes": [
+          "support Node 26",
+          "aleksander @baskaaleksander"
+        ]
+      },
       {
         "version": "0.1.5 (2026-10-28)",
         "notes": []
@@ -147,23 +161,26 @@
         "notes": [
           "update dependencies to their latest majors"
         ]
-      },
-      {
-        "version": "0.1.3 (2026-10-26)",
-        "notes": []
       }
     ]
   },
   "ferry": {
-    "version": "0.2.4",
+    "version": "0.2.5",
     "packages": [
       "strapi-plugin-ferry"
     ],
     "downloads": {
-      "strapi-plugin-ferry": 820
+      "strapi-plugin-ferry": 740
     },
-    "monthly": 820,
+    "monthly": 740,
     "changelog": [
+      {
+        "version": "0.2.5 (2026-11-21)",
+        "notes": [
+          "support Node 26",
+          "aleksander @baskaaleksander"
+        ]
+      },
       {
         "version": "0.2.4 (2026-11-17)",
         "notes": [
@@ -173,12 +190,6 @@
       {
         "version": "0.2.3 (2026-10-28)",
         "notes": []
-      },
-      {
-        "version": "0.2.2 (2026-10-26)",
-        "notes": [
-          "update dependencies to their latest majors"
-        ]
       }
     ]
   }
