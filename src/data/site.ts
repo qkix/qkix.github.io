@@ -99,7 +99,7 @@ export const GAMES: Game[] = [
             store: "https://play.google.com/store/apps/details?id=eu.qkix.crosswoven" },
   },
   {
-    id: "layerfall", name: "Layerfall", accent: "#4FD6E8", status: "test",
+    id: "layerfall", name: "Layerfall", accent: "#4FD6E8", status: "live",
     shots: ["1_menu", "2_play", "3_clear", "7_hold", "4_chaos"], shotLangs: ["en", "pl"], videoLangs: [],
     tag: { en: "Drop and turn blocks into a deep 3D well – fill a layer and it clears.",
            pl: "Wrzucaj i obracaj klocki w głębokiej studni 3D – pełna warstwa znika." },
