@@ -28,6 +28,7 @@ SHOTS = {
     "crosswoven": ["2_board", "4_solved", "5_sampler", "1_menu", "6_big"],
     "layerfall": ["1_menu", "2_play", "3_clear", "7_hold", "4_chaos"],
     "windlayers": ["1_menu", "2_wind", "3_deliver", "4_night", "6_album"],
+    "koiswirl": ["1_menu", "2_play", "3_heron", "5_end", "6_achievements"],
 }
 LANGS = ["en", "pl"]
 
