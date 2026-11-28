@@ -11,7 +11,10 @@ const boxImg = document.getElementById("box-img") as HTMLImageElement;
 let shots: string[] = [];
 let at = 0;
 let opener: HTMLElement | null = null;
-const show = () => { boxImg.src = shots[at]; };
+const show = () => {
+  boxImg.src = shots[at];
+  for (const id of ["box-prev", "box-next"]) (document.getElementById(id) as HTMLElement).hidden = shots.length < 2;   // one picture: no arrows
+};
 const close = () => { box.hidden = true; opener?.focus(); };
 const stepBox = (d: number) => { at = (at + d + shots.length) % shots.length; show(); };
 document.querySelectorAll<HTMLElement>("[data-shots]").forEach((g) => {

@@ -400,6 +400,7 @@ body[data-style="dev"]::before { background: var(--night); }
 .post p { line-height: 1.7; margin: 0 0 14px; }
 .post .feats { margin: 0 0 14px; }
 .post figure { margin: 20px 0; }
-.post figure img { width: 180px; height: auto; border-radius: 8px; }
+.post figure img { width: 180px; height: auto; border-radius: 8px; cursor: zoom-in; transition: transform 0.15s; }
+.post figure img:hover { transform: translateY(-3px); }
 .post figcaption { font-size: 14px; opacity: .75; margin-top: 8px; max-width: 60ch; }
 .post-games { margin: 28px 0 16px; }
