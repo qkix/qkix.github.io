@@ -179,7 +179,7 @@ export const GUIDES: Record<string, Record<Lang, Guide>> = {
         "The art and sound are made by code: the mine walls, the gems, the dwarf's beards and helmets, and a soundtrack that grows darker the deeper you go. HOW TO PLAY uses tiny boards that play themselves, so each trick is shown rather than explained in a wall of text.",
       ],
       faq: [
-        ["Is Gloomdeep free?", "Yes, free on Google Play. Optional purchases remove the banner or add a forge pack of extra colours for your dwarf."],
+        ["Is Gloomdeep free?", "Yes, free on Google Play. Optional purchases remove the banner or add a forge pack of extra colors for your dwarf."],
         ["Is it hard?", "It starts gentle and gets properly tricky. Hints and unlimited undo are always there, so you can always finish a level; the gold gem is the hard part."],
         ["Can I play offline?", "Yes, all levels and the daily puzzle work without a connection."],
         ["Is there a daily puzzle?", "Yes, a daily puzzle that adapts to how far you have got, with a month calendar to catch up on missed days."],
@@ -214,8 +214,8 @@ export const GUIDES: Record<string, Record<Lang, Guide>> = {
     en: {
       play: [
         "Crosswoven is picture logic – the kind of puzzle also known as nonograms or griddlers – dressed as cross-stitch. Beside every row and above every column there are numbers. Each number is a run of stitched squares in that line, in that order, with at least one empty square between runs. From those numbers alone you work out which squares are stitched and which stay empty.",
-        "Tap a square to stitch it, or drag along a line to fill several at once. A switch at the bottom flips between stitch and X, the mark for a square you know is empty. Numbers grey out when their run is complete, and a finished line gets its crosses automatically. Big 20×20 patterns can be zoomed and moved around.",
-        "When the last square is right, the grid is stitched in colour, thread by thread, into a little picture on linen, and the patch is sewn into your patchwork sampler. You have three to five hearts per patch: a wrong stitch costs one. Hints show a square you can be sure of and explain why.",
+        "Tap a square to stitch it, or drag along a line to fill several at once. A switch at the bottom flips between stitch and X, the mark for a square you know is empty. Numbers gray out when their run is complete, and a finished line gets its crosses automatically. Big 20×20 patterns can be zoomed and moved around.",
+        "When the last square is right, the grid is stitched in color, thread by thread, into a little picture on linen, and the patch is sewn into your patchwork sampler. You have three to five hearts per patch: a wrong stitch costs one. Hints show a square you can be sure of and explain why.",
       ],
       tips: [
         "Start with the biggest numbers: in a 10-square line, a run of 8 must cover the 6 squares in the middle, wherever it starts.",
@@ -264,7 +264,7 @@ export const GUIDES: Record<string, Record<Lang, Guide>> = {
     en: {
       play: [
         "Layerfall is a falling-block puzzle in three dimensions. You look straight down into a deep well, and pieces made of small cubes fall into it one at a time. Swipe to move the falling piece across the well; tap one of three pills to turn it around one of three axes. Every pill shows a small picture of your own piece turning, so you always know what a turn will do. Hold a pill to preview the turn in the well before you commit; tap DROP to let the piece fall at once.",
-        "When a whole layer of the well is filled, it clears and everything above it sinks. Clearing two or four layers at once scores far more than one at a time. The pieces fall faster as your level rises, and the colours of the settled layers show how deep the stack is.",
+        "When a whole layer of the well is filled, it clears and everything above it sinks. Clearing two or four layers at once scores far more than one at a time. The pieces fall faster as your level rises, and the colors of the settled layers show how deep the stack is.",
         "There are four pits. FLAT is 5×5 with flat pieces, the best place to start. 3D is 5×5 and twelve layers deep with twisted pieces. WIDE is 7×7 with room to plan. CHAOS is 6×6 with big pieces, a faster start and a floor that rises every ten pieces. A DAILY WELL gives everyone the same pit and the same pieces each day.",
       ],
       tips: [
