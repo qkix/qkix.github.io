@@ -25,6 +25,26 @@ export interface Game {
 
 export const GAMES: Game[] = [
   {
+    id: "swashline", name: "Swashline", accent: "#1F9E9A", status: "soon",
+    shots: ["1_menu", "4_tide", "3_find", "5_result", "6_finds"], shotLangs: ["en", "pl"], videoLangs: [],
+    tag: { en: "Scan the sand, dig only where it must be, beat the tide.",
+           pl: "Skanuj piasek, kop tylko tam, gdzie musi być skarb, zdąż przed przypływem." },
+    lead: { en: "A beachcomber with a metal detector on a roped-off plot of sand. A scan says how many steps it is to the nearest buried find; dig only where it has to be. Every scan brings the tide closer, and a find under water is lost, so the order of your scans is the puzzle. Pure deduction, no guessing.",
+            pl: "Poszukiwacz z wykrywaczem metalu na ogrodzonym kawałku plaży. Skan mówi, ile kroków jest do najbliższego zakopanego skarbu; kopiesz tylko tam, gdzie musi być. Każdy skan przybliża przypływ, a skarb pod wodą przepada, więc kolejność skanów to cała zagadka. Czysta dedukcja, bez zgadywania." },
+    feats: { en: ["TODAY'S BEACH: one beach a day, the same for everyone, with a share row", "The tide closes a row of sand at a time", "A coast of beaches to clear, par and shells for each", "16 kinds of finds for the glass cabinet", "Every beach is checked to be solvable without a guess", "One thumb, no account"],
+             pl: ["PLAŻA DNIA: jedna dziennie, taka sama dla wszystkich, z wynikiem do udostępnienia", "Przypływ zamyka piasek rząd po rzędzie", "Wybrzeże plaż do przejścia, z wynikiem do pobicia i muszelkami", "16 rodzajów znalezisk do szklanej gabloty", "Każdą plażę da się rozwiązać bez zgadywania", "Jeden kciuk, bez konta"] },
+  },
+  {
+    id: "koiswirl", name: "Koiswirl", accent: "#E8553A", status: "soon",
+    shots: ["1_menu", "2_play", "3_heron", "5_end", "6_achievements"], shotLangs: ["en", "pl"], videoLangs: [],
+    tag: { en: "Draw loops around koi of one color in a calm garden pond.",
+           pl: "Rysuj pętle wokół koi jednego koloru w spokojnym ogrodowym stawie." },
+    lead: { en: "You look down on a garden pond full of koi. Draw a line with your finger; when it meets itself, the loop closes and catches every koi inside. One color scores, and big loops score much more. Another color in the loop sets the multiplier back to x1. A round takes 60 seconds, and good play wins time back.",
+            pl: "Patrzysz z góry na ogrodowy staw pełen koi. Rysuj linię palcem; kiedy dotknie samej siebie, pętla się zamyka i łapie wszystkie koi w środku. Jeden kolor daje punkty, a duże pętle dużo więcej. Inny kolor w pętli cofa mnożnik do x1. Runda trwa 60 sekund, a dobra gra oddaje czas." },
+    feats: { en: ["Three colors of koi in schools that drift, turn and mix", "Golden koi fit any loop; the heron hunts the biggest school", "Rain doubles every point; combos put seconds back on the clock", "DAILY POND: one pond a day, the same for everyone", "18 achievements, menus on washi paper with red seals", "Calm koto and flute music, no account"],
+             pl: ["Trzy kolory koi w ławicach, które płyną, skręcają i mieszają się", "Złote koi pasują do każdej pętli; czapla poluje na największą ławicę", "Deszcz podwaja punkty; combo oddaje sekundy", "STAW DNIA: jeden staw dziennie, taki sam dla wszystkich", "18 osiągnięć, menu na papierze washi z czerwonymi pieczęciami", "Spokojna muzyka koto i fletu, bez konta"] },
+  },
+  {
     id: "hoplow", name: "Hoplow", accent: "#FF9E40", status: "live", roadmap: true, web: true,
     rmBand: { en: "Out now on Google Play. Daily calendar, achievements, an Easter egg hunt, a new world… see what's coming to {name} and tell us what you'd like.",
               pl: "Już w Google Play. Kalendarz zagadek, osiągnięcia, wielkanocne szukanie jajek, nowy świat… zobacz, co szykujemy w {name}, i powiedz, czego ty chcesz." },
@@ -124,26 +144,6 @@ export const GAMES: Game[] = [
             optIn: "https://play.google.com/apps/testing/eu.qkix.windlayers",
             ios: "https://testflight.apple.com/join/VCbJBzYM",
             store: "https://play.google.com/store/apps/details?id=eu.qkix.windlayers" },
-  },
-  {
-    id: "koiswirl", name: "Koiswirl", accent: "#E8553A", status: "soon",
-    shots: ["1_menu", "2_play", "3_heron", "5_end", "6_achievements"], shotLangs: ["en", "pl"], videoLangs: [],
-    tag: { en: "Draw loops around koi of one color in a calm garden pond.",
-           pl: "Rysuj pętle wokół koi jednego koloru w spokojnym ogrodowym stawie." },
-    lead: { en: "You look down on a garden pond full of koi. Draw a line with your finger; when it meets itself, the loop closes and catches every koi inside. One color scores, and big loops score much more. Another color in the loop sets the multiplier back to x1. A round takes 60 seconds, and good play wins time back.",
-            pl: "Patrzysz z góry na ogrodowy staw pełen koi. Rysuj linię palcem; kiedy dotknie samej siebie, pętla się zamyka i łapie wszystkie koi w środku. Jeden kolor daje punkty, a duże pętle dużo więcej. Inny kolor w pętli cofa mnożnik do x1. Runda trwa 60 sekund, a dobra gra oddaje czas." },
-    feats: { en: ["Three colors of koi in schools that drift, turn and mix", "Golden koi fit any loop; the heron hunts the biggest school", "Rain doubles every point; combos put seconds back on the clock", "DAILY POND: one pond a day, the same for everyone", "18 achievements, menus on washi paper with red seals", "Calm koto and flute music, no account"],
-             pl: ["Trzy kolory koi w ławicach, które płyną, skręcają i mieszają się", "Złote koi pasują do każdej pętli; czapla poluje na największą ławicę", "Deszcz podwaja punkty; combo oddaje sekundy", "STAW DNIA: jeden staw dziennie, taki sam dla wszystkich", "18 osiągnięć, menu na papierze washi z czerwonymi pieczęciami", "Spokojna muzyka koto i fletu, bez konta"] },
-  },
-  {
-    id: "swashline", name: "Swashline", accent: "#1F9E9A", status: "soon",
-    shots: [], shotLangs: ["en", "pl"], videoLangs: [],
-    tag: { en: "Scan the sand, dig only where it must be, beat the tide.",
-           pl: "Skanuj piasek, kop tylko tam, gdzie musi być skarb, zdąż przed przypływem." },
-    lead: { en: "A beachcomber with a metal detector on a roped-off plot of sand. A scan says how many steps it is to the nearest buried find; dig only where it has to be. Every scan brings the tide closer, and a find under water is lost, so the order of your scans is the puzzle. Pure deduction, no guessing.",
-            pl: "Poszukiwacz z wykrywaczem metalu na ogrodzonym kawałku plaży. Skan mówi, ile kroków jest do najbliższego zakopanego skarbu; kopiesz tylko tam, gdzie musi być. Każdy skan przybliża przypływ, a skarb pod wodą przepada, więc kolejność skanów to cała zagadka. Czysta dedukcja, bez zgadywania." },
-    feats: { en: ["TODAY'S BEACH: one beach a day, the same for everyone, with a share row", "The tide closes a row of sand at a time", "A coast of beaches to clear, par and shells for each", "16 kinds of finds for the glass cabinet", "Every beach is checked to be solvable without a guess", "One thumb, no account"],
-             pl: ["PLAŻA DNIA: jedna dziennie, taka sama dla wszystkich, z wynikiem do udostępnienia", "Przypływ zamyka piasek rząd po rzędzie", "Wybrzeże plaż do przejścia, z wynikiem do pobicia i muszelkami", "16 rodzajów znalezisk do szklanej gabloty", "Każdą plażę da się rozwiązać bez zgadywania", "Jeden kciuk, bez konta"] },
   },
 ];
 export const VIDEO_ORDER = ["inchway", "brick-tanks", "crosswoven", "gloomdeep", "hoplow"];   // released games; add each on its launch day

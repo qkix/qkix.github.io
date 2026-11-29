@@ -9,6 +9,50 @@ export interface Post { id: string; date: string; games: string[]; cover: string
 
 export const POSTS: Post[] = [
   {
+    id: "two-new-games",
+    date: "2026-11-29",
+    games: ["swashline", "koiswirl"],
+    cover: "/swashline/shots/en/4_tide.png",
+    text: {
+      en: {
+        title: "Two new games: Koiswirl and Swashline",
+        lead: "Two new qkix games are on their way to the stores. One is a calm koi pond you draw loops in; the other is a beach puzzle where the tide is the clock. Here is what they are and how they got their names.",
+        body: [
+          ["h", "Koiswirl"],
+          ["p", "You look down on a garden pond full of koi in three colors. Draw a line with your finger; when it meets itself the loop closes and catches every koi inside. One color inside scores, and big loops score much more. Another color in the loop sets the multiplier back to x1 and scatters the fish. A round takes 60 seconds, and good play wins time back."],
+          ["img", "/koiswirl/shots/en/2_play.png", "Koiswirl: a loop around one color of koi."],
+          ["p", "Golden koi fit any loop. A heron wades in after the biggest school, and a rain shower doubles every point. There is a daily pond, the same for everyone. The prototype was called Koi Loop, but a game with that exact name came out on both stores while we were building ours, so the store name became Koiswirl."],
+          ["h", "Swashline"],
+          ["p", "A beachcomber with a metal detector works a roped-off plot of sand with three things buried in it. Tap a square and the detector says how many steps it is to the nearest find. Dig only where a find has to be. When you dig one up, every number on the beach counts again to the next one."],
+          ["img", "/swashline/shots/en/4_tide.png", "Swashline: the tide has closed two rows."],
+          ["p", "Before we built it, we checked the stores. The plain idea, a number of steps to the nearest hidden thing, already ships in at least four small apps released this autumn, and none of them has a single rating. So we added the tide. Every scan brings the sea closer, and a row under water is gone, finds and all. The order of your scans becomes the puzzle."],
+          ["p", "A game of pure deduction has to be fair, so a bot plays every beach before you do. It knows only what you know and digs only where a find must be. On the daily tide beach it clears 89 in 100 random beaches without a single guess; the other 11 are thrown away, and you only ever get a beach the bot solved. Each beach also has a par, the bot's number of scans, to beat."],
+          ["p", "Our first name for it was Strandline, the line of seaweed a tide leaves on a beach. It was taken on the App Store, so we went one word closer to the game: the swash line is how far a wave runs up the sand."],
+          ["h", "When"],
+          ["p", "Koiswirl has passed Google's review for our testers and is in Apple's review; Swashline is in Google's review now. Both will be free, with one banner and a video only when you ask for one. We will post here and on our social accounts when they go live."],
+        ],
+      },
+      pl: {
+        title: "Dwie nowe gry: Koiswirl i Swashline",
+        lead: "Dwie nowe gry qkix są w drodze do sklepów. Jedna to spokojny staw z koi, w którym rysujesz pętle; druga to plażowa łamigłówka, w której zegarem jest przypływ. Oto czym są i skąd mają nazwy.",
+        body: [
+          ["h", "Koiswirl"],
+          ["p", "Patrzysz z góry na ogrodowy staw pełen koi w trzech kolorach. Rysujesz linię palcem; kiedy dotknie samej siebie, pętla się zamyka i łapie wszystkie koi w środku. Jeden kolor w pętli daje punkty, a duże pętle dużo więcej. Inny kolor w pętli cofa mnożnik do x1 i rozpędza ryby. Runda trwa 60 sekund, a dobra gra oddaje czas."],
+          ["img", "/koiswirl/shots/pl/2_play.png", "Koiswirl: pętla wokół koi jednego koloru."],
+          ["p", "Złote koi pasują do każdej pętli. Czapla poluje na największą ławicę, a deszcz podwaja punkty. Jest staw dnia, taki sam dla wszystkich. Prototyp nazywał się Koi Loop, ale gra o dokładnie tej nazwie wyszła w obu sklepach, kiedy budowaliśmy naszą, więc w sklepie nazywa się Koiswirl."],
+          ["h", "Swashline"],
+          ["p", "Poszukiwacz z wykrywaczem metalu przeczesuje ogrodzony kawałek plaży, w którym zakopane są trzy rzeczy. Stukasz pole, a wykrywacz mówi, ile kroków jest do najbliższego skarbu. Kopiesz tylko tam, gdzie skarb musi być. Kiedy go wykopiesz, wszystkie liczby na plaży liczą się na nowo do następnego."],
+          ["img", "/swashline/shots/pl/4_tide.png", "Swashline: przypływ zamknął już dwa rzędy."],
+          ["p", "Zanim zaczęliśmy, sprawdziliśmy sklepy. Sam pomysł, czyli liczba kroków do najbliższej ukrytej rzeczy, jest już w co najmniej czterech małych aplikacjach z tej jesieni, i żadna nie ma ani jednej oceny. Dlatego dodaliśmy przypływ. Każdy skan przybliża morze, a rząd pod wodą przepada razem ze skarbami. Kolejność skanów staje się całą zagadką."],
+          ["p", "Gra oparta na czystej dedukcji musi być uczciwa, więc każdą plażę najpierw rozgrywa bot. Wie tylko to, co ty, i kopie tylko tam, gdzie skarb musi być. Na dziennej plaży z przypływem czyści 89 na 100 losowych plaż bez zgadywania; pozostałe 11 odpadają i dostajesz wyłącznie plaże, które bot rozwiązał. Każda plaża ma też normę, czyli liczbę skanów bota, do pobicia."],
+          ["p", "Pierwsza nazwa brzmiała Strandline, od linii wodorostów, którą przypływ zostawia na plaży. Była zajęta w App Store, więc poszliśmy o słowo bliżej gry: swash line to granica, do której fala podbiega na piasek."],
+          ["h", "Kiedy"],
+          ["p", "Koiswirl przeszedł już sprawdzenie Google dla naszych testerów i czeka na sprawdzenie w Apple; Swashline jest teraz w sprawdzaniu w Google Play. Obie będą darmowe, z jednym banerem i filmem tylko wtedy, gdy sam o niego poprosisz. Kiedy wejdą do sklepów, napiszemy tutaj i na naszych kontach."],
+        ],
+      },
+    },
+  },
+  {
     id: "first-minute",
     date: "2026-11-28",
     games: ["inchway", "hoplow", "gloomdeep", "crosswoven", "brick-tanks", "windlayers", "layerfall"],

@@ -29,7 +29,7 @@ SHOTS = {
     "layerfall": ["1_menu", "2_play", "3_clear", "7_hold", "4_chaos"],
     "windlayers": ["1_menu", "2_wind", "3_deliver", "4_night", "6_album"],
     "koiswirl": ["1_menu", "2_play", "3_heron", "5_end", "6_achievements"],
-    "swashline": [],                                  # store shots not made yet
+    "swashline": ["1_menu", "4_tide", "3_find", "5_result", "6_finds"],
 }
 LANGS = ["en", "pl"]
 
