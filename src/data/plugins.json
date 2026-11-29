@@ -9,13 +9,13 @@
       "better-blocks-core"
     ],
     "downloads": {
-      "strapi-plugin-better-blocks": 1703,
-      "better-blocks-react-renderer": 769,
-      "better-blocks-astro-renderer": 381,
-      "better-blocks-vue-renderer": 479,
-      "better-blocks-core": 1702
+      "strapi-plugin-better-blocks": 1696,
+      "better-blocks-react-renderer": 741,
+      "better-blocks-astro-renderer": 372,
+      "better-blocks-vue-renderer": 460,
+      "better-blocks-core": 1675
     },
-    "monthly": 5034,
+    "monthly": 4944,
     "changelog": [
       {
         "version": "0.25.2 (2026-11-21)",
@@ -49,14 +49,14 @@
       "chartkit-editor"
     ],
     "downloads": {
-      "strapi-plugin-chartkit": 447,
-      "chartkit-core": 487,
-      "chartkit-react-renderer": 443,
-      "chartkit-astro-renderer": 436,
-      "chartkit-vue-renderer": 394,
-      "chartkit-editor": 418
+      "strapi-plugin-chartkit": 434,
+      "chartkit-core": 475,
+      "chartkit-react-renderer": 419,
+      "chartkit-astro-renderer": 426,
+      "chartkit-vue-renderer": 385,
+      "chartkit-editor": 399
     },
-    "monthly": 2625,
+    "monthly": 2538,
     "changelog": [
       {
         "version": "0.3.4 (2026-11-21)",
@@ -83,9 +83,9 @@
       "strapi-plugin-rewind"
     ],
     "downloads": {
-      "strapi-plugin-rewind": 720
+      "strapi-plugin-rewind": 697
     },
-    "monthly": 720,
+    "monthly": 697,
     "changelog": [
       {
         "version": "0.4.4 (2026-11-21)",
@@ -112,9 +112,9 @@
       "strapi-plugin-greenlight"
     ],
     "downloads": {
-      "strapi-plugin-greenlight": 489
+      "strapi-plugin-greenlight": 471
     },
-    "monthly": 489,
+    "monthly": 471,
     "changelog": [
       {
         "version": "0.1.9 (2026-11-21)",
@@ -141,9 +141,9 @@
       "strapi-plugin-blueprint"
     ],
     "downloads": {
-      "strapi-plugin-blueprint": 394
+      "strapi-plugin-blueprint": 377
     },
-    "monthly": 394,
+    "monthly": 377,
     "changelog": [
       {
         "version": "0.1.6 (2026-11-21)",
@@ -170,9 +170,9 @@
       "strapi-plugin-ferry"
     ],
     "downloads": {
-      "strapi-plugin-ferry": 740
+      "strapi-plugin-ferry": 693
     },
-    "monthly": 740,
+    "monthly": 693,
     "changelog": [
       {
         "version": "0.2.5 (2026-11-21)",

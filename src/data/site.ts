@@ -135,6 +135,16 @@ export const GAMES: Game[] = [
     feats: { en: ["Three colors of koi in schools that drift, turn and mix", "Golden koi fit any loop; the heron hunts the biggest school", "Rain doubles every point; combos put seconds back on the clock", "DAILY POND: one pond a day, the same for everyone", "18 achievements, menus on washi paper with red seals", "Calm koto and flute music, no account"],
              pl: ["Trzy kolory koi w ławicach, które płyną, skręcają i mieszają się", "Złote koi pasują do każdej pętli; czapla poluje na największą ławicę", "Deszcz podwaja punkty; combo oddaje sekundy", "STAW DNIA: jeden staw dziennie, taki sam dla wszystkich", "18 osiągnięć, menu na papierze washi z czerwonymi pieczęciami", "Spokojna muzyka koto i fletu, bez konta"] },
   },
+  {
+    id: "swashline", name: "Swashline", accent: "#1F9E9A", status: "soon",
+    shots: [], shotLangs: ["en", "pl"], videoLangs: [],
+    tag: { en: "Scan the sand, dig only where it must be, beat the tide.",
+           pl: "Skanuj piasek, kop tylko tam, gdzie musi być skarb, zdąż przed przypływem." },
+    lead: { en: "A beachcomber with a metal detector on a roped-off plot of sand. A scan says how many steps it is to the nearest buried find; dig only where it has to be. Every scan brings the tide closer, and a find under water is lost, so the order of your scans is the puzzle. Pure deduction, no guessing.",
+            pl: "Poszukiwacz z wykrywaczem metalu na ogrodzonym kawałku plaży. Skan mówi, ile kroków jest do najbliższego zakopanego skarbu; kopiesz tylko tam, gdzie musi być. Każdy skan przybliża przypływ, a skarb pod wodą przepada, więc kolejność skanów to cała zagadka. Czysta dedukcja, bez zgadywania." },
+    feats: { en: ["TODAY'S BEACH: one beach a day, the same for everyone, with a share row", "The tide closes a row of sand at a time", "A coast of beaches to clear, par and shells for each", "16 kinds of finds for the glass cabinet", "Every beach is checked to be solvable without a guess", "One thumb, no account"],
+             pl: ["PLAŻA DNIA: jedna dziennie, taka sama dla wszystkich, z wynikiem do udostępnienia", "Przypływ zamyka piasek rząd po rzędzie", "Wybrzeże plaż do przejścia, z wynikiem do pobicia i muszelkami", "16 rodzajów znalezisk do szklanej gabloty", "Każdą plażę da się rozwiązać bez zgadywania", "Jeden kciuk, bez konta"] },
+  },
 ];
 export const VIDEO_ORDER = ["inchway", "brick-tanks", "crosswoven", "gloomdeep", "hoplow"];   // released games; add each on its launch day
 
