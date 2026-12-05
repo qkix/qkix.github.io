@@ -26,7 +26,7 @@ export interface Game {
 export const GAMES: Game[] = [
   {
     id: "swashline", name: "Swashline", accent: "#1F9E9A", status: "live",
-    shots: ["1_menu", "4_tide", "3_find", "5_result", "6_finds"], shotLangs: ["en", "pl"], videoLangs: [],
+    shots: ["1_menu", "4_tide", "3_find", "5_result", "6_finds"], shotLangs: ["en", "pl"], videoLangs: ["en", "pl"],
     tag: { en: "Scan the sand, dig only where it must be, beat the tide.",
            pl: "Skanuj piasek, kop tylko tam, gdzie musi być skarb, zdąż przed przypływem." },
     lead: { en: "A beachcomber with a metal detector on a roped-off plot of sand. A scan says how many steps it is to the nearest buried find; dig only where it has to be. Every scan brings the tide closer, and a find under water is lost, so the order of your scans is the puzzle. Pure deduction, no guessing.",
@@ -39,7 +39,7 @@ export const GAMES: Game[] = [
   },
   {
     id: "koiswirl", name: "Koiswirl", accent: "#E8553A", status: "live",
-    shots: ["1_menu", "2_play", "3_heron", "5_end", "6_achievements"], shotLangs: ["en", "pl"], videoLangs: [],
+    shots: ["1_menu", "2_play", "3_heron", "5_end", "6_achievements"], shotLangs: ["en", "pl"], videoLangs: ["en", "pl"],
     tag: { en: "Draw loops around koi of one color in a calm garden pond.",
            pl: "Rysuj pętle wokół koi jednego koloru w spokojnym ogrodowym stawie." },
     lead: { en: "You look down on a garden pond full of koi. Draw a line with your finger; when it meets itself, the loop closes and catches every koi inside. One color scores, and big loops score much more. Another color in the loop sets the multiplier back to x1. A round takes 60 seconds, and good play wins time back.",
@@ -126,7 +126,7 @@ export const GAMES: Game[] = [
   },
   {
     id: "layerfall", name: "Layerfall", accent: "#4FD6E8", status: "live",
-    shots: ["1_menu", "2_play", "3_clear", "7_hold", "4_chaos"], shotLangs: ["en", "pl"], videoLangs: [],
+    shots: ["1_menu", "2_play", "3_clear", "7_hold", "4_chaos"], shotLangs: ["en", "pl"], videoLangs: ["en", "pl"],
     tag: { en: "Drop and turn blocks into a deep 3D well – fill a layer and it clears.",
            pl: "Wrzucaj i obracaj klocki w głębokiej studni 3D – pełna warstwa znika." },
     lead: { en: "You look down into a deep well. Blocks fall in one at a time: swipe to move them, tap a pill to turn them on any of three axes – every pill shows your block turning, so you always know what happens. Fill a whole layer and it clears; the stack rises, the pace with it.",
@@ -139,7 +139,7 @@ export const GAMES: Game[] = [
   },
   {
     id: "windlayers", name: "Windlayers", accent: "#E8584A", status: "live",
-    shots: ["1_menu", "2_wind", "3_deliver", "4_night", "6_album"], shotLangs: ["en"], videoLangs: [],
+    shots: ["1_menu", "2_wind", "3_deliver", "4_night", "6_album"], shotLangs: ["en"], videoLangs: ["en", "pl"],
     tag: { en: "A hot-air balloon post: ride the wind layers and drop the mail on every house.",
            pl: "Balonowa poczta: łap warstwy wiatru i zrzucaj listy na każdy dom." },
     lead: { en: "A balloon has no steering wheel – only the wind, and every height blows its own way. Climb into the layer that takes you where the mail must go, sink into the one that brings you back, drop the letters on the houses with red flags and land softly on the yellow field before the gas runs out.",
