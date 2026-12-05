@@ -30,6 +30,7 @@ SHOTS = {
     "windlayers": ["1_menu", "2_wind", "3_deliver", "4_night", "6_album"],
     "koiswirl": ["1_menu", "2_play", "3_heron", "5_end", "6_achievements"],
     "swashline": ["1_menu", "4_tide", "3_find", "5_result", "6_finds"],
+    "sixlineup": ["1_title", "3_toss_after_lineup", "4_caught_ask", "6_getaway", "8_paper_closed"],
 }
 LANGS = ["en", "pl"]
 

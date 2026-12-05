@@ -25,6 +25,16 @@ export interface Game {
 
 export const GAMES: Game[] = [
   {
+    id: "sixlineup", name: "Sixalike", accent: "#D8A22A", status: "soon",
+    shots: ["1_title", "3_toss_after_lineup", "4_caught_ask", "6_getaway", "8_paper_closed"], shotLangs: ["en", "pl"], videoLangs: [],
+    tag: { en: "Two seconds to see the thief. Six lookalikes in the lineup. Which one was it?",
+           pl: "Dwie sekundy, żeby zobaczyć złodzieja. Sześciu podobnych w szeregu. Który to?" },
+    lead: { en: "A thief bolts past with a sack of apples and you see him for two seconds. Then six people stand in the lineup, and five of them look a lot like him. Every thief you catch talks about his boss, and the notebook fills: no hat, a purple top, a tall one. The sixth case of every file is the boss himself.",
+            pl: "Złodziej przebiega z workiem jabłek, a ty widzisz go przez dwie sekundy. Potem w szeregu staje sześć osób, a pięć z nich jest do niego bardzo podobnych. Każdy złapany złodziej mówi coś o szefie i notes się zapełnia: bez czapki, fioletowa bluza, wysoki. Szósta sprawa w każdych aktach to sam szef." },
+    feats: { en: ["Two seconds, six suspects, one thumb", "Catch the gang to sketch the boss: what you ask matters", "Hat swaps on the run, trams, shop windows, night and camera footage", "Stare a suspect down once a case: the guilty one sweats", "TODAY'S GANG: one file a day, the same for everyone", "Five places in five lights, 10 languages, no account"],
+             pl: ["Dwie sekundy, sześciu podejrzanych, jeden kciuk", "Łap gang, żeby naszkicować szefa: liczy się, o co pytasz", "Zmiana czapki w biegu, tramwaje, witryny, noc i nagrania z kamery", "Raz na sprawę wpatrz się w podejrzanego: winny się poci", "GANG DNIA: jedne akta dziennie, takie same dla wszystkich", "Pięć miejsc w pięciu porach, 10 języków, bez konta"] },
+  },
+  {
     id: "swashline", name: "Swashline", accent: "#1F9E9A", status: "live",
     shots: ["1_menu", "4_tide", "3_find", "5_result", "6_finds"], shotLangs: ["en", "pl"], videoLangs: ["en", "pl"],
     tag: { en: "Scan the sand, dig only where it must be, beat the tide.",
