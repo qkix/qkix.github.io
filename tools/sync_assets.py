@@ -110,7 +110,8 @@ def policy(game):
 
 def video(game, lang):
     """build/trailer/trailer_<lang>.mp4 (1920x1080, make_trailer.py; Inchway: build/reels/trailer.mp4,
-    English only) -> 1280x720 for the web + a poster."""
+    English only) -> the web copy + a poster. Kept at 1920x1080 (5 Dec 2026): a 1280x720 copy scales the x3 pixel art by
+    2/3 and smears every pixel; x264 crf 16 -tune animation keeps the pixels' edges and colors."""
     src = ARCADE / game / "build" / "trailer" / f"trailer_{lang}.mp4"
     if not src.exists() and lang == "en":
         src = ARCADE / game / "build" / "reels" / "trailer.mp4"
@@ -119,8 +120,8 @@ def video(game, lang):
         return out.exists()
     out.parent.mkdir(parents=True, exist_ok=True)
     ff = ["ffmpeg", "-loglevel", "error", "-y"]
-    subprocess.run(ff + ["-i", str(src), "-vf", "scale=1280:720:flags=area", "-c:v", "libx264", "-preset", "slow",
-                         "-crf", "22", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", str(out)], check=True)
+    subprocess.run(ff + ["-i", str(src), "-c:v", "libx264", "-preset", "slow", "-crf", "16", "-tune", "animation",
+                         "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "128k", "-movflags", "+faststart", str(out)], check=True)
     subprocess.run(ff + ["-ss", "1", "-i", str(out), "-frames:v", "1", "-q:v", "3",
                          str(out.with_suffix(".jpg"))], check=True)
     return True
